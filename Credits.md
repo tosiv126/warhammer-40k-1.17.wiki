@@ -1,6 +1,6 @@
 Programmers
 * [CBG] Tosiv#6348 
-* corgi in tights#0737 
+* corgi in tights 
 * DH - gun system
 
 Modelers
@@ -8,11 +8,12 @@ Modelers
 * corgi in tights
 * Giodude1580 for two corrupted servitor models
 
-Texture Artists
+Textures
 * [CBG] Tosiv#6348
 * crispytwig - adamantium, plasteel, ceramite, and nutrient paste textures 
 * Giodude1580 - corrupted servitor textures
 * Harry - plasteel block, red barrel, computer block
+* Gvzbgul - link to [pack](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/resource-packs/1225521-16x-1-7-gvzbguls-warhammer-40k-pack) and link to [permission](https://www.minecraftforum.net/members/gvzbgul/posts)
 
 Translators
 * LockOriginalMods - russian localization
