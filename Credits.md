@@ -2,6 +2,7 @@ Programmers
 * [CBG] Tosiv#6348 
 * corgi in tights 
 * DH - gun system
+* UpcraftLP - Fabrication Bench ([Twitter](https://twitter.com/UpcraftLP), [Github](https://github.com/UpcraftLP), [Homepage](https://upcraft.dev))
 
 Modelers
 * [CBG] Tosiv#6348 
